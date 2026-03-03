@@ -1,0 +1,161 @@
+:root {
+    --bg: #0f0f0f;
+    --text: #ffffff;
+    --card: #1a1a1a;
+    --accent: #ffd000;
+}
+
+body.light {
+    --bg: #ffffff;
+    --text: #000000;
+    --card: #f3f3f3;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    transition: 0.3s;
+}
+
+/* NAVBAR */
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    z-index: 1000;
+    transition: 0.3s;
+}
+
+header.scrolled {
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(10px);
+    border-radius: 50px;
+    width: 90%;
+    left: 5%;
+    top: 15px;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: var(--text);
+}
+
+.primary-btn {
+    background: var(--accent);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#themeToggle {
+    margin-right: 10px;
+    border: none;
+    background: transparent;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* HERO */
+.hero {
+    padding: 150px 20px 100px;
+    text-align: center;
+}
+
+/* SECTIONS */
+.section {
+    padding: 80px 60px;
+    text-align: center;
+}
+
+.alt {
+    background: var(--card);
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: var(--card);
+    padding: 30px;
+    border-radius: 20px;
+    width: 220px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+/* HOW IT WORKS */
+.steps {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.step {
+    max-width: 200px;
+}
+
+.circle {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: var(--accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin: auto;
+    margin-bottom: 15px;
+}
+
+/* FOOTER */
+footer {
+    background: var(--card);
+    padding: 50px 60px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+footer h4 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 30px;
+    opacity: 0.6;
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+    header {
+        padding: 15px 20px;
+    }
+    .section {
+        padding: 60px 20px;
+    }
+}
