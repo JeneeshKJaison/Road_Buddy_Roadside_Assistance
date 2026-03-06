@@ -1,120 +1,237 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Car Buddy</title>
-<link rel="stylesheet" href="Index_style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Buddy</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="Index_style.css">
 </head>
 
 <body>
 
-<!-- NAVBAR -->
-<header id="navbar">
-    <div class="logo">⚡ Car Buddy</div>
-
-    <nav>
-        <a href="#services">Services</a>
-        <a href="#products">Products</a>
-        <a href="#how">How It Works</a>
-        <a href="#footer">Contact</a>
-    </nav>
-
-    <div class="nav-right">
-        <button id="themeToggle">🌙</button>
-        <button class="primary-btn" onclick="scrollToBook()">Book a Service</button>
-    </div>
-</header>
-
-<!-- HERO -->
-<section class="hero">
-    <h1>24/7 Roadside Assistance</h1>
-    <p>Bike & Car Repair Service Anytime & Anywhere</p>
-    <button class="primary-btn" onclick="scrollToBook()">Book Now</button>
-</section>
-
-<!-- SERVICES -->
-<section id="services" class="section">
-    <h2>Our Services</h2>
-    <div class="card-container">
-        <div class="card">Breakdown Assistance</div>
-        <div class="card">Fuel Delivery</div>
-        <div class="card">Battery Jumpstart</div>
-        <div class="card">Vehicle Service</div>
-    </div>
-</section>
-
-<!-- PRODUCTS -->
-<section id="products" class="section alt">
-    <h2>Our Products</h2>
-    <div class="card-container">
-        <div class="card">Engine Oil</div>
-        <div class="card">Car Battery</div>
-        <div class="card">Emergency Toolkit</div>
-    </div>
-</section>
-
-<!-- HOW IT WORKS -->
-<section id="how" class="section">
-    <h2>How It Works</h2>
-    <div class="steps">
-        <div class="step">
-            <div class="circle">01</div>
-            <h3>Select Service</h3>
-            <p>Choose the service you need.</p>
-        </div>
-        <div class="step">
-            <div class="circle">02</div>
-            <h3>Share Location</h3>
-            <p>Allow GPS or enter address.</p>
-        </div>
-        <div class="step">
-            <div class="circle">03</div>
-            <h3>Get Matched</h3>
-            <p>Nearest mechanic assigned.</p>
-        </div>
-        <div class="step">
-            <div class="circle">04</div>
-            <h3>Service Done</h3>
-            <p>Pay securely & rate service.</p>
-        </div>
-    </div>
-</section>
-
-<!-- BOOK SECTION -->
-<section id="book" class="section alt">
-    <h2>Book a Service</h2>
-    <button class="primary-btn">Confirm Booking</button>
-</section>
-
-<!-- FOOTER -->
-<footer id="footer">
-    <div class="footer-container">
-        <div>
-            <h3>Car Buddy</h3>
-            <p>Your trusted roadside partner.</p>
+    <!-- NAVBAR -->
+    <header id="navbar">
+        <div class="logo">
+            <img src="img/car-repair.png" alt="Road Buddy Logo">
+            <span>Road Buddy</span>
         </div>
 
-        <div>
-            <h4>Services</h4>
-            <p>Breakdown</p>
-            <p>Fuel Delivery</p>
-            <p>Battery Jumpstart</p>
+        <nav>
+            <a href="#services">Services</a>
+            <a href="#products">Products</a>
+            <a href="#how">How It Works</a>
+            <a href="#footer">Contact</a>
+        </nav>
+
+        <div class="nav-right">
+            <button id="themeToggle">🌙</button>
+            <div class="auth-group">
+                <button class="auth-btn-outline">Sign In</button>
+                <button class="auth-btn-outline">Log In</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <p class="subtitle">24/7 ON-SPOT</p>
+            <h1>Bike & Car<br>Repair Service</h1>
+            <p>Anytime & Anywhere in India.<br>Experts in All ICE, EV & CNG Repairs</p>
+            <button class="primary-btn" onclick="scrollToBook()">Book Service <i
+                    class="fas fa-chevron-right"></i></button>
+        </div>
+        <div class="hero-image">
+            <img src="img/emergency-auto-mechanic-changing-flat-tire-road.jpg" alt="Mechanic looking at car">
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section">
+        <h2>Our Services</h2>
+        <div class="card-container">
+            <div class="service-card">
+                <i class="fa-solid fa-truck-pickup fa-2x"></i>
+                <h3>Towing</h3>
+                <p>Anything from flatbed to safe lifting</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-car-burst fa-2x"></i>
+                <h3>Flat Tyre</h3>
+                <p>Quick flat tyre repair or replacement</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-car-battery fa-2x"></i>
+                <h3>Battery Jumpstart</h3>
+                <p>Instant jumpstart to get you going</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-key fa-2x"></i>
+                <h3>Starting Problem</h3>
+                <p>Expert diagnosis and fixed on spot</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-unlock-keyhole fa-2x"></i>
+                <h3>Key Unlock Assistance</h3>
+                <p>Locked out? We'll get you back in</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-gas-pump fa-2x"></i>
+                <h3>Fuel Delivery</h3>
+                <p>Emergency fuel delivered to you</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-screwdriver-wrench fa-2x"></i>
+                <h3>Fitment Service</h3>
+                <p>Professional parts fitment</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-video fa-2x"></i>
+                <h3>Dashcam Installation</h3>
+                <p>Expert dashcam wiring and setup</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-music fa-2x"></i>
+                <h3>Multimedia System Installation</h3>
+                <p>Premium infotainment upgrades</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-magnifying-glass-chart fa-2x"></i>
+                <h3>Car Inspection</h3>
+                <p>Comprehensive vehicle checkup</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-motorcycle fa-2x"></i>
+                <h3>Bike Express Service</h3>
+                <p>Quick service for two-wheelers</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section id="products" class="section alt">
+        <h2>Our Products</h2>
+        <div class="card-container">
+            <div class="service-card">
+                <i class="fa-solid fa-oil-can fa-2x"></i>
+                <h3>Engine Oil</h3>
+                <p>Premium grade engine oils</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-car-battery fa-2x"></i>
+                <h3>Car Battery</h3>
+                <p>High quality replacement batteries</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-toolbox fa-2x"></i>
+                <h3>Emergency Toolkit</h3>
+                <p>Essential tools for any trip</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how" class="section">
+        <h2>How It Works</h2>
+        <div class="steps">
+            <div class="step">
+                <div class="circle">01</div>
+                <h3>Select Service</h3>
+                <p>Choose the service you need.</p>
+            </div>
+
+            <div class="step">
+                <div class="circle">02</div>
+                <h3>Share Location</h3>
+                <p>Allow GPS or enter address.</p>
+            </div>
+
+            <div class="step">
+                <div class="circle">03</div>
+                <h3>Get Matched</h3>
+                <p>Nearest mechanic assigned.</p>
+            </div>
+
+            <div class="step">
+                <div class="circle">04</div>
+                <h3>Service Done</h3>
+                <p>Pay securely & rate service.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- IMPACT SECTION -->
+    <section class="impact section alt">
+        <h2>Driving Impact Across India</h2>
+        <div class="impact-grid">
+            <div class="impact-card">
+                <i class="fa-solid fa-car-side fa-3x"></i>
+                <h3 class="counter" data-target="3.0" data-suffix="M+">0</h3>
+                <p>Vehicles Served</p>
+            </div>
+            <div class="impact-card">
+                <i class="fa-solid fa-map-location-dot fa-3x"></i>
+                <h3 class="counter" data-target="19" data-suffix="K+">0</h3>
+                <p>Pincodes Covered</p>
+            </div>
+            <div class="impact-card">
+                <i class="fa-solid fa-user-gear fa-3x"></i>
+                <h3 class="counter" data-target="11" data-suffix="K+">0</h3>
+                <p>Service Providers</p>
+            </div>
+            <div class="impact-card">
+                <i class="fa-solid fa-users fa-3x"></i>
+                <h3 class="counter" data-target="2.8" data-suffix="M+">0</h3>
+                <p>Subscribed Users</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICE SHOWCASE -->
+    <!-- <section class="service-showcase section">
+        <div class="image">
+            <img src="img/hero-banner.jpg" alt="Mechanic working on car">
+        </div>
+        <div class="content">
+            <h2>Professional Roadside Mechanics</h2>
+            <p>Trained experts ready to assist anywhere.</p>
+        </div>
+    </section> -->
+
+    <!-- FOOTER -->
+    <footer id="footer">
+        <div class="footer-container">
+            <div>
+                <div class="logo">
+                    <img src="img/car-repair.png" alt="Road Buddy Logo">
+                    <span>Road Buddy</span>
+                </div>
+                <p style="margin-top: 15px;">Your trusted roadside partner.</p>
+            </div>
+
+            <div>
+                <h4>Quick Links</h4>
+                <a href="#services">Services</a><br>
+                <a href="#products">Products</a><br>
+                <a href="#how">How It Works</a>
+            </div>
+
+            <div>
+                <h4>Contact</h4>
+                <p><i class="fa-solid fa-phone"></i> 1800-123-4567</p>
+                <p><i class="fa-solid fa-envelope"></i> support@carbuddy.com</p>
+                <p><i class="fa-solid fa-location-dot"></i> India</p>
+            </div>
         </div>
 
-        <div>
-            <h4>Contact</h4>
-            <p>1800-123-4567</p>
-            <p>support@carbuddy.com</p>
-            <p>India</p>
+        <div class="copyright">
+            © 2026 Car Buddy. All rights reserved.
         </div>
-    </div>
+    </footer>
 
-    <div class="copyright">
-        © 2026 Car Buddy. All rights reserved.
-    </div>
-</footer>
-
-<script src="Script.js"></script>
+    <script src="Script.js"></script>
 </body>
+
 </html>
