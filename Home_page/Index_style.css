@@ -1,0 +1,375 @@
+:root {
+    --bg: #ffffff;
+    --text: #111;
+    --glass: rgba(255, 255, 255, 0.6);
+    --border: rgba(255, 255, 255, 0.3);
+    --accent: #ffc400;
+    --card: #f3f3f3;
+}
+
+body.dark {
+    --bg: #0f0f0f;
+    --text: #fff;
+    --glass: rgba(0, 0, 0, 0.55);
+    --border: rgba(255, 255, 255, 0.1);
+    --card: #1a1a1a;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    transition: 0.3s;
+}
+
+/* NAVBAR */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: var(--bg);
+    transition: 0.4s;
+    z-index: 1000;
+    box-sizing: border-box;
+    border-bottom: 2px solid var(--border);
+}
+
+header.scrolled {
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 92%;
+    border-radius: 40px;
+    background: var(--glass);
+    backdrop-filter: blur(16px);
+    border: 1px solid var(--border);
+    padding: 10px 30px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.logo img {
+    width: 32px;
+    height: 32px;
+}
+
+nav a {
+    margin: 0 18px;
+    text-decoration: none;
+    color: var(--text);
+    font-weight: 500;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.auth-group {
+    display: flex;
+    background: transparent;
+    border: 1px solid var(--accent);
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.auth-btn-outline {
+    background: transparent;
+    border: none;
+    padding: 10px 22px;
+    font-weight: 600;
+    cursor: pointer;
+    color: var(--text);
+    transition: 0.3s;
+}
+
+.auth-btn-outline:hover {
+    background: var(--accent);
+    color: #111;
+}
+
+.auth-btn {
+    background: var(--accent);
+    border: none;
+    padding: 10px 22px;
+    border-radius: 30px;
+    font-weight: 600;
+    cursor: pointer;
+    color: #111;
+}
+
+.primary-btn {
+    background: var(--accent);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #111;
+}
+
+#themeToggle {
+    border: none;
+    background: transparent;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 150px 60px 100px;
+    gap: 40px;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 600px;
+}
+
+.hero-content .subtitle {
+    color: var(--accent);
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin: 0 0 20px 0;
+}
+
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    color: #666;
+}
+
+body.dark .hero-content p {
+    color: #bbb;
+}
+
+.hero-image {
+    flex: 1;
+    text-align: right;
+}
+
+.hero-image img {
+    max-width: 100%;
+    border-radius: 40px 0 0 40px;
+}
+
+/* SECTIONS */
+.section {
+    padding: 80px 60px;
+    text-align: center;
+}
+
+.alt {
+    background: var(--card);
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: var(--card);
+    padding: 30px;
+    border-radius: 20px;
+    width: 220px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.service-card {
+    background: var(--card);
+    padding: 30px;
+    border-radius: 20px;
+    width: 220px;
+    transition: 0.3s;
+    text-align: center;
+}
+
+.service-card i {
+    color: var(--accent);
+    margin-bottom: 15px;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+}
+
+/* HOW IT WORKS */
+.steps {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0;
+    margin-top: 40px;
+}
+
+.step {
+    flex: 1;
+    position: relative;
+    text-align: center;
+}
+
+.step:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    top: 35px;
+    /* Half of circle height */
+    left: 50%;
+    width: 100%;
+    height: 1px;
+    background: #ccc;
+    z-index: 1;
+}
+
+.circle {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: var(--accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin: 0 auto 15px auto;
+    color: #111;
+    position: relative;
+    z-index: 2;
+}
+
+/* IMPACT ACROSS INDIA */
+.impact-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.impact-card {
+    background: var(--card);
+    padding: 30px;
+    border-radius: 20px;
+    width: 200px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.impact-card i {
+    margin-bottom: 15px;
+    color: var(--text);
+}
+
+.pop {
+    animation: pop 0.5s ease;
+}
+
+@keyframes pop {
+    0% {
+        transform: scale(0.8)
+    }
+
+    50% {
+        transform: scale(1.2)
+    }
+
+    100% {
+        transform: scale(1)
+    }
+}
+
+/* SERVICE SHOWCASE */
+.service-showcase {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding: 70px;
+    flex-wrap: wrap;
+    text-align: left;
+}
+
+.service-showcase .image img {
+    width: 350px;
+    max-width: 100%;
+    border-radius: 20px;
+}
+
+.service-showcase .content {
+    max-width: 400px;
+}
+
+/* FOOTER */
+footer {
+    background: var(--card);
+    padding: 50px 60px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+footer h4 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+footer a {
+    color: var(--text);
+    text-decoration: none;
+    line-height: 1.8;
+}
+
+footer a:hover {
+    color: var(--accent);
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 30px;
+    opacity: 0.6;
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+    header {
+        padding: 15px 20px;
+    }
+
+    .section {
+        padding: 60px 20px;
+    }
+}
