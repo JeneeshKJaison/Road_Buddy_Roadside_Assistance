@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Road Buddy</title>
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Inter Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo-icon">
+                <i class="fas fa-car-side"></i>
+            </div>
+            <div class="logo-text">
+                <h2>Road Buddy</h2>
+                <p>User Dashboard</p>
+            </div>
+        </div>
+
+        <ul class="nav-links">
+            <li class="nav-item">
+                <a href="#" class="nav-link active">
+                    <i class="fas fa-th-large"></i>
+                    <span>Dashboard</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="book_service.html" class="nav-link">
+                    <i class="fas fa-tools"></i>
+                    <span>Book Service</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="track_mechanic.html" class="nav-link">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Track Mechanic</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="#" class="nav-link">
+                    <i class="fas fa-history"></i>
+                    <span>Service History</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="#" class="nav-link">
+                    <i class="fas fa-box"></i>
+                    <span>Product</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="profile.html" class="nav-link">
+                    <i class="fas fa-user"></i>
+                    <span>Profile</span>
+                </a>
+            </li>
+        </ul>
+
+        <div class="sidebar-footer">
+            <a href="login.html" class="sign-out">
+                <i class="fas fa-sign-out-alt"></i>
+                <span>Sign Out</span>
+            </a>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <header class="header">
+            <div class="header-title">
+                <h1>Welcome back, <span id="userName">Arun</span></h1>
+                <p>Here is your vehicle service overview</p>
+            </div>
+            <button class="btn-primary" onclick="location.href='book_service.html'">
+                <i class="fas fa-plus"></i>
+                Book Service
+            </button>
+        </header>
+
+        <!-- Stats Grid -->
+        <section class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-info">
+                    <p>Total Services</p>
+                    <div class="stat-value">12</div>
+                    <div class="stat-sub positive">+2 this month</div>
+                </div>
+                <div class="stat-icon">
+                    <i class="fas fa-wrench"></i>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-info">
+                    <p>Active Request</p>
+                    <div class="stat-value">1</div>
+                    <div class="stat-sub">In progress</div>
+                </div>
+                <div class="stat-icon">
+                    <i class="fas fa-clock"></i>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-info">
+                    <p>Vehicles</p>
+                    <div class="stat-value">2</div>
+                    <div class="stat-sub">Car, Bike</div>
+                </div>
+                <div class="stat-icon">
+                    <i class="fas fa-car"></i>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-info">
+                    <p>Avg Rating Given</p>
+                    <div class="stat-value">4.8</div>
+                    <div class="stat-sub">Out of 5</div>
+                </div>
+                <div class="stat-icon">
+                    <i class="fas fa-star"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- Active Service Section -->
+        <section class="active-service-section">
+            <h2 class="section-title">Active Service</h2>
+            <div class="active-service-card">
+                <div class="service-main">
+                    <div class="service-icon">
+                        <i class="fas fa-car-crash"></i>
+                    </div>
+                    <div class="service-details">
+                        <h3>Breakdown Assistance</h3>
+                        <p>Mechanic: Ravi Kumar</p>
+                        <div class="service-meta">
+                            <span><i class="fas fa-history"></i> ETA: 15 mins</span>
+                            <span><i class="fas fa-map-pin"></i> 2.3 km away</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="service-actions">
+                    <span class="badge-progress">In Progress</span>
+                    <button class="btn-outline" onclick="location.href='track_mechanic.html'"><i
+                            class="fas fa-location-arrow"></i> Track</button>
+                    <button class="btn-outline"><i class="fas fa-phone"></i> Call</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mechanic Location Section -->
+        <section class="location-section">
+            <h2 class="section-title">Mechanic Location</h2>
+            <div class="map-container">
+                <!-- Grid Lines and Markers as placeholders -->
+                <div class="marker marker-mechanic">
+                    <div class="marker-icon"><i class="fas fa-wrench"></i></div>
+                    <div class="marker-label">Mechanic</div>
+                </div>
+                <div class="marker marker-user">
+                    <div class="marker-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div class="marker-label">You</div>
+                </div>
+                <div class="map-placeholder-text">Live Map View (Simulation)</div>
+            </div>
+        </section>
+
+        <!-- Service History Section -->
+        <section class="history-section">
+            <h2 class="section-title">Recent Service History</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Service</th>
+                            <th>Date</th>
+                            <th>Mechanic</th>
+                            <th>Status</th>
+                            <th>Rating</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#1234</td>
+                            <td>Oil Change</td>
+                            <td>Mar 01, 2024</td>
+                            <td>Suresh V</td>
+                            <td><span class="badge-completed">Completed</span></td>
+                            <td>4.5 <i class="fas fa-star" style="color: #ffcc33;"></i></td>
+                        </tr>
+                        <tr>
+                            <td>#1232</td>
+                            <td>Battery Jump</td>
+                            <td>Feb 20, 2024</td>
+                            <td>Amit K</td>
+                            <td><span class="badge-completed">Completed</span></td>
+                            <td>5.0 <i class="fas fa-star" style="color: #ffcc33;"></i></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="../js/dashboard.js"></script>
+</body>
+
+</html>

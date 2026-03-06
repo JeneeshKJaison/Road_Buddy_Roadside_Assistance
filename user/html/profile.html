@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile | Road Buddy</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/profile.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar (Reused from dashboard) -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo-icon">
+                    <i class="fas fa-car-side"></i>
+                </div>
+                <div class="logo-text">
+                    <h2>Road Buddy</h2>
+                    <p>User Dashboard</p>
+                </div>
+            </div>
+
+            <ul class="nav-links">
+                <li class="nav-item">
+                    <a href="dashboard.html" class="nav-link">
+                        <i class="fas fa-th-large"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="book_service.html" class="nav-link">
+                        <i class="fas fa-tools"></i>
+                        <span>Book Service</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="track_mechanic.html" class="nav-link">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Track Mechanic</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fas fa-history"></i>
+                        <span>Service History</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fas fa-box"></i>
+                        <span>Product</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="profile.html" class="nav-link active">
+                        <i class="fas fa-user"></i>
+                        <span>Profile</span>
+                    </a>
+                </li>
+            </ul>
+
+            <div class="sidebar-footer">
+                <a href="login.html" class="sign-out">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Sign Out</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="header">
+                <div class="header-title">
+                    <h1>Your Profile</h1>
+                    <p>Manage your account settings and vehicle details</p>
+                </div>
+                <div class="header-actions">
+                    <button class="btn-edit" id="toggleEditBtn">
+                        <i class="fas fa-edit"></i> Edit Profile
+                    </button>
+                    <button class="btn-save" id="saveChangesBtn" style="display: none;">
+                        <i class="fas fa-check"></i> Save Changes
+                    </button>
+                    <button class="btn-cancel" id="cancelEditBtn" style="display: none;">
+                        Cancel
+                    </button>
+                </div>
+            </header>
+
+            <div class="profile-container">
+                <!-- Top Card: Banner & Avatar -->
+                <div class="profile-card banner-card">
+                    <div class="card-banner"></div>
+                    <div class="user-summary">
+                        <div class="avatar-container">
+                            <img src="https://ui-avatars.com/api/?name=Arun+S&background=ffcc33&color=111827&size=128"
+                                alt="User Avatar" id="profileAvatar">
+                            <div class="avatar-overlay" title="Change Photo">
+                                <i class="fas fa-camera"></i>
+                            </div>
+                        </div>
+                        <div class="user-info-text">
+                            <h2 id="displayUserName">Arun S</h2>
+                            <p id="displayUserEmail">arun.s@example.com</p>
+                            <span class="badge-premium">Premium Member</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="profile-grid">
+                    <!-- Personal Information -->
+                    <div class="profile-card">
+                        <div class="card-header">
+                            <h3><i class="fas fa-user-circle"></i> Personal Information</h3>
+                        </div>
+                        <div class="info-list">
+                            <div class="info-item">
+                                <label>Full Name</label>
+                                <span class="view-mode" id="fullNameVal">Arun S</span>
+                                <input type="text" class="edit-mode" id="fullNameInput" value="Arun S"
+                                    style="display: none;">
+                            </div>
+                            <div class="info-item">
+                                <label>Email Address</label>
+                                <span class="view-mode" id="emailVal">arun.s@example.com</span>
+                                <input type="email" class="edit-mode" id="emailInput" value="arun.s@example.com"
+                                    style="display: none;">
+                            </div>
+                            <div class="info-item">
+                                <label>Phone Number</label>
+                                <span class="view-mode" id="phoneVal">+91 98765 43210</span>
+                                <input type="tel" class="edit-mode" id="phoneInput" value="+91 98765 43210"
+                                    style="display: none;">
+                            </div>
+                            <div class="info-item">
+                                <label>Location</label>
+                                <span class="view-mode" id="addressVal">Kollam, Kerala</span>
+                                <input type="text" class="edit-mode" id="addressInput" value="Kollam, Kerala"
+                                    style="display: none;">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- My Vehicles -->
+                    <div class="profile-card">
+                        <div class="card-header">
+                            <h3><i class="fas fa-car-side"></i> My Vehicles</h3>
+                            <button class="btn-add-vehicle"><i class="fas fa-plus"></i></button>
+                        </div>
+                        <div class="vehicle-list">
+                            <div class="vehicle-item">
+                                <div class="vehicle-icon"><i class="fas fa-car"></i></div>
+                                <div class="vehicle-info">
+                                    <h4>Honda City</h4>
+                                    <p>KL-02-AB-1234</p>
+                                </div>
+                                <div class="vehicle-actions">
+                                    <button class="btn-mini"><i class="fas fa-ellipsis-v"></i></button>
+                                </div>
+                            </div>
+                            <div class="vehicle-item">
+                                <div class="vehicle-icon"><i class="fas fa-motorcycle"></i></div>
+                                <div class="vehicle-info">
+                                    <h4>Royal Enfield</h4>
+                                    <p>KL-02-CD-5678</p>
+                                </div>
+                                <div class="vehicle-actions">
+                                    <button class="btn-mini"><i class="fas fa-ellipsis-v"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Account Security -->
+                    <div class="profile-card">
+                        <div class="card-header">
+                            <h3><i class="fas fa-shield-alt"></i> Account Security</h3>
+                        </div>
+                        <div class="security-options">
+                            <div class="setting-item">
+                                <div class="setting-info">
+                                    <span>Two-Factor Authentication</span>
+                                    <p>Add an extra layer of security</p>
+                                </div>
+                                <label class="switch">
+                                    <input type="checkbox" checked>
+                                    <span class="slider round"></span>
+                                </label>
+                            </div>
+                            <button class="btn-outline-dark">Change Password</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="../js/profile.js"></script>
+</body>
+
+</html>

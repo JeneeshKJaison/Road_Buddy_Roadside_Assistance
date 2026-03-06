@@ -1,0 +1,731 @@
+/* Shared Variables */
+:root {
+    --primary-color: #ffcc33;
+    --primary-hover: #e6b800;
+    --dark-bg: #111827;
+    --bg-light: #f3f4f6;
+    --text-main: #111827;
+    --text-init: #ffffff;
+    --text-muted: #6b7280;
+    --white: #ffffff;
+    --border-color: #e5e7eb;
+    --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: var(--bg-light);
+    color: var(--text-main);
+    line-height: 1.5;
+}
+
+/* Navbar Initial State */
+.navbar {
+    background-color: var(--dark-bg);
+    color: var(--white);
+    padding: 1rem 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Navbar Scrolled State - Floating Rounded Rectangle */
+.navbar.scrolled {
+    top: 20px;
+    width: 90%;
+    left: 5%;
+    border-radius: 50px;
+    background-color: var(--dark-bg);
+    /* Blue as requested */
+    box-shadow: var(--shadow-lg);
+    border: none;
+    padding: 0.75rem 0;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem;
+    transition: all 0.3s;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.btn-back {
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--white);
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    transition: all 0.2s;
+}
+
+.navbar.scrolled .btn-back {
+    background: rgba(255, 255, 255, 0.2);
+    color: var(--white);
+}
+
+.btn-back:hover {
+    background: var(--primary-color);
+    color: var(--dark-bg);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.brand-icon {
+    background-color: var(--primary-color);
+    color: var(--dark-bg);
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+}
+
+.brand-name {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--white);
+}
+
+.navbar.scrolled .brand-name {
+    color: var(--white);
+}
+
+.nav-menu {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.7);
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: color 0.2s;
+}
+
+.navbar.scrolled .nav-link {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.nav-link:hover {
+    color: var(--primary-color);
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+}
+
+.contact-number {
+    font-weight: 600;
+    color: var(--white);
+    font-size: 0.95rem;
+}
+
+.navbar.scrolled .contact-number {
+    color: var(--white);
+}
+
+/* Booking Container */
+.booking-container {
+    max-width: 1200px;
+    margin: 120px auto 4rem;
+    padding: 0 2rem;
+}
+
+/* Stepper */
+.stepper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 4rem;
+}
+
+.step {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: #9ca3af;
+}
+
+.step.active {
+    color: var(--text-main);
+    font-weight: 600;
+}
+
+.step-number {
+    width: 32px;
+    height: 32px;
+    background-color: #e5e7eb;
+    color: #6b7280;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+}
+
+.step.active .step-number {
+    background-color: var(--primary-color);
+    color: var(--dark-bg);
+}
+
+.separator {
+    font-size: 0.8rem;
+    margin-left: 0.5rem;
+}
+
+/* Service Selection */
+.section-header {
+    text-align: left;
+    margin-bottom: 2.5rem;
+}
+
+.section-header h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.section-header p {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+}
+
+/* Categories Area */
+.category-block {
+    margin-bottom: 4rem;
+}
+
+.category-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #4b5563;
+    margin-bottom: 1.5rem;
+    letter-spacing: 0.02em;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+/* Service Card Refactored - Horizontal Rounded Rectangle */
+.service-card {
+    background-color: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 1.25rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--primary-color);
+}
+
+.service-card.selected {
+    background-color: #fffbef;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 2px var(--primary-color);
+}
+
+.card-info {
+    flex: 1;
+    padding-right: 1.5rem;
+}
+
+.card-info h3 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+    color: var(--text-main);
+}
+
+.service-price {
+    font-size: 0.9rem;
+    color: var(--primary-color);
+    font-weight: 700;
+    margin-top: 0.5rem;
+}
+
+.card-info p {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.card-photo-box {
+    width: 60px;
+    height: 60px;
+    background-color: #f3f4f6;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.75rem;
+    color: var(--dark-bg);
+    transition: all 0.3s;
+    flex-shrink: 0;
+}
+
+.service-card:hover .card-photo-box {
+    background-color: var(--primary-color);
+    transform: scale(1.05);
+}
+
+.service-card.selected .card-photo-box {
+    background-color: var(--primary-color);
+}
+
+/* Footer Action */
+.action-footer {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 4rem;
+}
+
+.btn-continue {
+    background-color: var(--primary-color);
+    color: var(--dark-bg);
+    border: none;
+    padding: 0.85rem 3rem;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    transition: all 0.3s;
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.btn-continue.enabled {
+    opacity: 1;
+    cursor: pointer;
+    box-shadow: 0 10px 15px -3px rgba(255, 204, 51, 0.3);
+}
+
+.btn-continue.enabled:hover {
+    background-color: var(--primary-hover);
+    transform: translateY(-2px);
+}
+
+/* Vehicle Selection Step 2 */
+.vehicle-selection-area {
+    margin-bottom: 3rem;
+}
+
+.vehicle-selection-area h3,
+.location-selection-area h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-main);
+    margin-bottom: 1.5rem;
+}
+
+.vehicle-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.vehicle-chip {
+    background-color: var(--white);
+    border: 1px solid var(--border-color);
+    padding: 0.75rem 1.5rem;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-weight: 500;
+}
+
+.vehicle-chip.active {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: var(--dark-bg);
+    box-shadow: 0 4px 12px rgba(255, 204, 51, 0.3);
+}
+
+.vehicle-chip i {
+    font-size: 1.1rem;
+}
+
+/* Location Selection Step 2 */
+.location-box {
+    background-color: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+.map-placeholder {
+    height: 300px;
+    background-color: #f9fafb;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border-bottom: 1px solid var(--border-color);
+    transition: background-color 0.3s;
+}
+
+.map-placeholder:hover {
+    background-color: #f3f4f6;
+}
+
+.map-placeholder i {
+    font-size: 3rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.map-placeholder p {
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: var(--text-main);
+}
+
+.location-hint {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-top: 0.5rem;
+}
+
+.location-input-group {
+    padding: 1.5rem;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.input-wrapper {
+    flex: 1;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-wrapper i {
+    position: absolute;
+    left: 1.25rem;
+    color: var(--primary-color);
+}
+
+.input-wrapper input {
+    width: 100%;
+    padding: 0.85rem 1rem 0.85rem 3rem;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.input-wrapper input:focus {
+    border-color: var(--primary-color);
+}
+
+.btn-detect {
+    background-color: transparent;
+    color: #3b82f6;
+    /* Keep this blue for 'Detect' as common UI pattern or make it yellow? User screenshot has blue 'Detect'. I'll stick to theme if possible or blue if it looks native. User said blue as before for navbar... but theme is yellow/black. I'll use blue for 'Detect' as per screenshot but yellow for Primary actions. */
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+/* Footer Flex */
+.action-footer-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 4rem;
+}
+
+.btn-back-step {
+    background-color: var(--white);
+    color: var(--text-main);
+    border: 1px solid var(--border-color);
+    padding: 0.85rem 2.5rem;
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-back-step:hover {
+    background-color: #f9fafb;
+    border-color: var(--text-muted);
+}
+
+/* Step 3: Confirmation Summary */
+.summary-card {
+    background-color: var(--white);
+    border-radius: 20px;
+    padding: 2.5rem;
+    box-shadow: var(--shadow-lg);
+    border: 1px solid var(--border-color);
+    max-width: 800px;
+    margin: 4rem auto 0;
+}
+
+.summary-title {
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+    color: var(--text-muted);
+    font-weight: 700;
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+}
+
+.summary-details {
+    margin-bottom: 2.5rem;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 1.25rem 0;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.summary-label {
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+.summary-value {
+    color: var(--text-main);
+    font-weight: 700;
+}
+
+.total-row {
+    border-bottom: none;
+    margin-top: 1rem;
+    padding-top: 1.5rem;
+    border-top: 2px solid #f1f5f9;
+}
+
+.total-row .summary-label {
+    font-size: 1.1rem;
+    color: var(--text-main);
+    font-weight: 700;
+}
+
+.price-highlight {
+    font-size: 1.5rem;
+    color: #3b82f6;
+    font-weight: 700;
+}
+
+/* Payment Notice */
+.payment-notice {
+    background-color: #fffbeb;
+    border: 1px solid #fef3c7;
+    border-radius: 12px;
+    padding: 1.25rem;
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+}
+
+.payment-notice i {
+    color: #d97706;
+    margin-top: 0.2rem;
+}
+
+.payment-notice p {
+    font-size: 0.9rem;
+    color: #92400e;
+    line-height: 1.5;
+}
+
+/* Book Now Button */
+.btn-book-now {
+    background-color: #f97316;
+    color: var(--white);
+    border: none;
+    padding: 1rem 3rem;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    box-shadow: 0 4px 14px rgba(249, 115, 22, 0.4);
+}
+
+.btn-book-now:hover {
+    background-color: #ea580c;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(249, 115, 22, 0.5);
+}
+
+/* Footer Styling (Reuse from before but ensuring dark theme) */
+.main-footer {
+    background-color: var(--dark-bg);
+    color: var(--white);
+    padding: 5rem 0 3rem;
+    margin-top: 5rem;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    gap: 4rem;
+    padding: 0 1.5rem;
+}
+
+.footer-brand p {
+    color: #94a3b8;
+    margin-top: 1.5rem;
+    max-width: 300px;
+    font-size: 0.95rem;
+}
+
+.main-footer .brand-icon {
+    background-color: var(--primary-color);
+}
+
+.main-footer .brand-name {
+    color: var(--white);
+}
+
+.footer-nav h4,
+.footer-contact h4 {
+    font-size: 0.9rem;
+    letter-spacing: 0.05em;
+    color: #94a3b8;
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+}
+
+.footer-nav ul,
+.footer-contact ul {
+    list-style: none;
+}
+
+.footer-nav ul li,
+.footer-contact ul li {
+    margin-bottom: 0.75rem;
+}
+
+.footer-nav ul li a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: color 0.2s;
+}
+
+.footer-nav ul li a:hover {
+    color: var(--primary-color);
+}
+
+.footer-contact ul li {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 0.95rem;
+    color: #cbd5e1;
+}
+
+.footer-contact ul li i {
+    color: #64748b;
+}
+
+@media (max-width: 1024px) {
+    .nav-container {
+        padding: 0 1.5rem;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+
+    .nav-menu {
+        display: none;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .booking-container {
+        margin-top: 100px;
+        padding: 0 1rem;
+    }
+
+    .stepper {
+        display: none;
+    }
+
+    .location-input-group {
+        flex-direction: column;
+    }
+
+    .btn-detect {
+        align-self: flex-end;
+    }
+}

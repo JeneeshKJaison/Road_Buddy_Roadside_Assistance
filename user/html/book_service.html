@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Service | Road Buddy</title>
+    <link rel="stylesheet" href="../css/book_service.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="navbar" id="mainNavbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <button class="btn-back" onclick="location.href='dashboard.html'">
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+                <div class="brand">
+                    <div class="brand-icon">
+                        <i class="fas fa-wrench"></i>
+                    </div>
+                    <span class="brand-name">Road Buddy</span>
+                </div>
+            </div>
+            <nav class="nav-menu">
+                <a href="#" class="nav-link">Product</a>
+                <a href="track_mechanic.html" class="nav-link">Track Mechanic</a>
+                <a href="#" class="nav-link sign-out-link">Sign Out</a>
+            </nav>
+            <div class="nav-actions">
+                <span class="contact-number"><i class="fas fa-phone-alt"></i> 1800-123-4567</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="booking-container">
+        <!-- Stepper (Optional, keeping for layout consistency if needed, or can remove) -->
+        <div class="stepper">
+            <div class="step active">
+                <div class="step-number">1</div>
+                <div class="step-label">Select Service</div>
+                <i class="fas fa-chevron-right separator"></i>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <div class="step-label">Vehicle & Location</div>
+                <i class="fas fa-chevron-right separator"></i>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <div class="step-label">Confirm</div>
+            </div>
+        </div>
+
+        <section class="service-categories">
+
+            <!-- Roadside Assistance -->
+            <!-- Step 1: Service Selection -->
+            <div id="bookingStep1">
+                <div class="category-block">
+                    <h2 class="category-title">Roadside Assistance</h2>
+                    <div class="service-grid">
+                        <div class="service-card" data-service="Towing" data-category="Roadside">
+                            <div class="card-info">
+                                <h3>Towing</h3>
+                                <p>Professional towing service for all vehicle types.</p>
+                                <div class="service-price">starts from ₹399</div>
+                            </div>
+                            <div class="card-photo-box">
+                                <i class="fas fa-truck-pickup"></i>
+                            </div>
+                        </div>
+                        <div class="service-card" data-service="Flat-Tyre" data-category="Roadside">
+                            <div class="card-info">
+                                <h3>Flat-Tyre</h3>
+                                <p>Quick flat tyre replacement and puncture repair.</p>
+                                <div class="service-price">starts from ₹399</div>
+                            </div>
+                            <div class="card-photo-box">
+                                <i class="fas fa-tools"></i>
+                            </div>
+                        </div>
+                        <div class="service-card" data-service="Battery-Jumpstart" data-category="Roadside">
+                            <div class="card-info">
+                                <h3>Battery-Jumpstart</h3>
+                                <p>Instant jumpstart service to get you back on the road.</p>
+                                <div class="service-price">starts from ₹399</div>
+                            </div>
+                            <div class="card-photo-box">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                        </div>
+                        <div class="service-card" data-service="Starting Problem" data-category="Roadside">
+                            <div class="card-info">
+                                <h3>Starting Problem</h3>
+                                <p>Diagnosis and fix for vehicle starting issues.</p>
+                                <div class="service-price">starts from ₹399</div>
+                            </div>
+                            <div class="card-photo-box">
+                                <i class="fas fa-key"></i>
+                            </div>
+                        </div>
+                        <div class="service-card" data-service="Key-Unlock-Assistance" data-category="Roadside">
+                            <div class="card-info">
+                                <h3>Key-Unlock</h3>
+                                <p>Locked out? We'll help you gain access safely.</p>
+                                <div class="service-price">starts from ₹399</div>
+                            </div>
+                            <div class="card-photo-box">
+                                <i class="fas fa-unlock-alt"></i>
+                            </div>
+                        </div>
+                        <div class="service-card" data-service="Fuel-Delivery" data-category="Roadside">
+                            <div class="card-info">
+                                <h3>Fuel-Delivery</h3>
+                                <p>Emergency fuel delivery wherever you are.</p>
+                                <div class="service-price">starts from ₹399</div>
+                            </div>
+                            <div class="card-photo-box">
+                                <i class="fas fa-gas-pump"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="category-block">
+                    <h2 class="category-title">Fitment Services</h2>
+                    <div class="service-grid">
+                        <div class="service-card" data-service="Fitment Service" data-category="Fitment">
+                            <div class="card-info">
+                                <h3>Fitment Service</h3>
+                                <p>Expert installation of parts and accessories.</p>
+                                <div class="service-price">starts from ₹699</div>
+                            </div>
+                            <div class="card-photo-box">
+                                <i class="fas fa-cogs"></i>
+                            </div>
+                        </div>
+                        <div class="service-card" data-service="Dashcam Installation" data-category="Fitment">
+                            <div class="card-info">
+                                <h3>Dashcam Installation</h3>
+                                <p>Hardwired installation for your dash camera.</p>
+                                <div class="service-price">starts from ₹699</div>
+                            </div>
+                            <div class="card-photo-box">
+                                <i class="fas fa-video"></i>
+                            </div>
+                        </div>
+                        <div class="service-card" data-service="Multimedia System Installation" data-category="Fitment">
+                            <div class="card-info">
+                                <h3>Multimedia System</h3>
+                                <p>Professional setup for your car's audio and infotainment.</p>
+                                <div class="service-price">starts from ₹699</div>
+                            </div>
+                            <div class="card-photo-box">
+                                <i class="fas fa-music"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="category-block">
+                    <h2 class="category-title">General Repair Services</h2>
+                    <div class="service-grid">
+                        <div class="service-card" data-service="Car Inspection" data-category="General">
+                            <div class="card-info">
+                                <h3>Car Inspection</h3>
+                                <p>Multi-point safety and performance check.</p>
+                                <div class="service-price">starts from ₹499</div>
+                            </div>
+                            <div class="card-photo-box">
+                                <i class="fas fa-clipboard-check"></i>
+                            </div>
+                        </div>
+                        <div class="service-card" data-service="Bike Express Services" data-category="General">
+                            <div class="card-info">
+                                <h3>Bike Express Services</h3>
+                                <p>Quick service and maintenance for two-wheelers.</p>
+                                <div class="service-price">starts from ₹499</div>
+                            </div>
+                            <div class="card-photo-box">
+                                <i class="fas fa-motorcycle"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="action-footer">
+                    <button class="btn-continue" id="continueBtn" disabled>
+                        Continue <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Step 2: Vehicle & Location (Initially Hidden) -->
+            <div id="bookingStep2" style="display: none;">
+                <div class="section-header">
+                    <h2>Vehicle & Location</h2>
+                    <p>Select your vehicle type and confirm your location</p>
+                </div>
+
+                <div class="vehicle-selection-area">
+                    <h3>Vehicle Type</h3>
+                    <div class="vehicle-chips">
+                        <div class="vehicle-chip active" data-type="Car">
+                            <i class="fas fa-car"></i>
+                            <span>Car</span>
+                        </div>
+                        <div class="vehicle-chip" data-type="Bike">
+                            <i class="fas fa-motorcycle"></i>
+                            <span>Bike</span>
+                        </div>
+                        <div class="vehicle-chip" data-type="Truck">
+                            <i class="fas fa-truck"></i>
+                            <span>Truck</span>
+                        </div>
+                        <div class="vehicle-chip" data-type="Auto">
+                            <i class="fas fa-shuttle-van"></i>
+                            <span>Auto</span>
+                        </div>
+                        <div class="vehicle-chip" data-type="Bus">
+                            <i class="fas fa-bus"></i>
+                            <span>Bus</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="location-selection-area">
+                    <h3>Your Location</h3>
+                    <div class="location-box">
+                        <div class="map-placeholder">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <p>Tap to set your location</p>
+                            <span class="location-hint">Or allow location access for auto-detect</span>
+                        </div>
+                        <div class="location-input-group">
+                            <div class="input-wrapper">
+                                <i class="fas fa-map-pin"></i>
+                                <input type="text" id="locationInput" placeholder="kollam" value="kollam">
+                            </div>
+                            <button class="btn-detect" id="detectBtn">Detect</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="action-footer-flex">
+                    <button class="btn-back-step" id="backToStep1">Back</button>
+                    <button class="btn-continue enabled" id="confirmStep2">
+                        Continue <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Step 3: Confirmation (Initially Hidden) -->
+            <div id="bookingStep3" style="display: none;">
+                <div class="section-header">
+                    <h2>Confirm Booking</h2>
+                    <p>Review your details and confirm</p>
+                </div>
+
+                <div class="summary-card">
+                    <h3 class="summary-title">BOOKING SUMMARY</h3>
+                    <div class="summary-details">
+                        <div class="summary-row">
+                            <span class="summary-label">Service</span>
+                            <span class="summary-value" id="summaryService">Roadside Assistance</span>
+                        </div>
+                        <div class="summary-row">
+                            <span class="summary-label">Vehicle</span>
+                            <span class="summary-value" id="summaryVehicle">Car</span>
+                        </div>
+                        <div class="summary-row">
+                            <span class="summary-label">Location</span>
+                            <span class="summary-value" id="summaryLocation">Kollam</span>
+                        </div>
+                        <div class="summary-row total-row">
+                            <span class="summary-label">Estimated Cost</span>
+                            <span class="summary-value price-highlight" id="summaryCost">From ₹399</span>
+                        </div>
+                    </div>
+                    <div class="payment-notice">
+                        <i class="fas fa-info-circle"></i>
+                        <p>Note: Additional charges will be paid through the mechanic via online payment method or as
+                            cash to the mechanic.</p>
+                    </div>
+                </div>
+
+                <div class="action-footer-flex">
+                    <button class="btn-back-step" id="backToStep2">Back</button>
+                    <button class="btn-book-now" id="bookNowBtn">
+                        Book Now <i class="fas fa-check"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="brand">
+                    <div class="brand-icon">
+                        <i class="fas fa-wrench"></i>
+                    </div>
+                    <span class="brand-name">Road Buddy</span>
+                </div>
+                <p>Your trusted partner for roadside assistance and vehicle services. Available 24/7 across all major
+                    cities.</p>
+            </div>
+
+            <div class="footer-nav">
+                <h4>SERVICES</h4>
+                <ul>
+                    <li><a href="#">Breakdown Assistance</a></li>
+                    <li><a href="#">Fuel Delivery</a></li>
+                    <li><a href="#">Vehicle Service</a></li>
+                    <li><a href="#">Hire Mechanic</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-nav">
+                <h4>COMPANY</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Partners</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>CONTACT</h4>
+                <ul>
+                    <li><i class="fas fa-phone"></i> 1800-123-4567</li>
+                    <li><i class="fas fa-envelope"></i> support@vehiclecare.com</li>
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Service Road, Bangalore, India</li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/book_service.js"></script>
+</body>
+
+</html>
