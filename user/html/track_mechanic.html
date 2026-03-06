@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Tracking - Road Buddy</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <link rel="stylesheet" href="../css/track_mechanic.css">
+</head>
+
+<body>
+    <header class="tracking-header">
+        <div class="header-content">
+            <button class="btn-back" onclick="history.back()">
+                <i class="fas fa-arrow-left"></i>
+            </button>
+            <div class="header-info">
+                <h1>Live Tracking</h1>
+                <p>Service #SVC-2048</p>
+            </div>
+            <div class="status-badge">Mechanic En Route</div>
+        </div>
+    </header>
+
+    <main class="tracking-container">
+        <!-- Floating Arrival Info Bar -->
+        <div class="arrival-info-bar">
+            <div class="info-item">
+                <div class="info-icon">
+                    <i class="fas fa-clock"></i>
+                </div>
+                <div class="info-text">
+                    <span class="label">Estimated Arrival</span>
+                    <span class="value" id="etaText">12 mins</span>
+                </div>
+            </div>
+            <div class="info-divider"></div>
+            <div class="info-item">
+                <div class="info-text align-right">
+                    <span class="label">Distance</span>
+                    <span class="value" id="distanceText">2.3 km</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Map Container -->
+        <div id="map"></div>
+
+        <!-- Collapsible Details Sheet -->
+        <div class="details-sheet" id="detailsSheet">
+            <div class="sheet-handle" id="sheetToggle">
+                <i class="fas fa-chevron-down" id="toggleIcon"></i>
+            </div>
+
+            <div class="sheet-content">
+                <div class="mechanic-brief">
+                    <div class="mechanic-avatar">
+                        <span class="avatar-init">RK</span>
+                    </div>
+                    <div class="mechanic-info">
+                        <h3>Ravi Kumar</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.9</span>
+                            <span class="jobs-count">• 156 jobs</span>
+                        </div>
+                    </div>
+                    <div class="contact-actions">
+                        <button class="btn-icon-action chat"><i class="far fa-comment"></i></button>
+                        <button class="btn-icon-action call"><i class="fas fa-phone"></i></button>
+                    </div>
+                </div>
+
+                <div class="details-grid">
+                    <div class="detail-box">
+                        <span class="label">Service</span>
+                        <span class="value">Breakdown Assistance</span>
+                    </div>
+                    <div class="detail-box">
+                        <span class="label">Vehicle</span>
+                        <span class="value">Honda City</span>
+                    </div>
+                    <div class="detail-box">
+                        <span class="label">Booking Time</span>
+                        <span class="value">10:30 AM</span>
+                    </div>
+                    <div class="detail-box">
+                        <span class="label">Est. Cost</span>
+                        <span class="value highlight">₹450</span>
+                    </div>
+                </div>
+
+                <div class="tracking-progress">
+                    <h4 class="section-title">PROGRESS</h4>
+                    <div class="progress-timeline">
+                        <div class="timeline-step completed">
+                            <div class="step-icon"><i class="fas fa-paper-plane"></i></div>
+                            <span>Booked</span>
+                        </div>
+                        <div class="timeline-step completed">
+                            <div class="step-icon"><i class="fas fa-user-check"></i></div>
+                            <span>Assigned</span>
+                        </div>
+                        <div class="timeline-step active">
+                            <div class="step-icon"><i class="fas fa-motorcycle"></i></div>
+                            <span>En Route</span>
+                        </div>
+                        <div class="timeline-step">
+                            <div class="step-icon">4</div>
+                            <span>Arrived</span>
+                        </div>
+                        <div class="timeline-step">
+                            <div class="step-icon">5</div>
+                            <span>Completed</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="../js/track_mechanic.js"></script>
+</body>
+
+</html>
