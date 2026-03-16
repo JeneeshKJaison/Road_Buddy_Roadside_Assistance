@@ -89,4 +89,17 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         }, 5000); // Update every 5 seconds
     }
+
+    // Theme Toggle
+    const themeToggleBtn = document.getElementById("themeToggle");
+    if (themeToggleBtn) {
+        themeToggleBtn.addEventListener("click", function () {
+            document.body.classList.toggle("dark");
+            if (document.body.classList.contains("dark")) {
+                this.textContent = "☀️";
+            } else {
+                this.textContent = "🌙";
+            }
+        });
+    }
 });

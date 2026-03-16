@@ -1,9 +1,9 @@
 /* profile.css */
 :root {
-    --primary-color: #ffcc33;
+    --primary-color: #ffc400;
     --primary-hover: #e6b82e;
-    --dark-bg: #111827;
-    --darker-bg: #0f172a;
+    --dark-bg: #ffffff;
+    --darker-bg: #f9fafb;
     --text-main: #111827;
     --text-muted: #6b7280;
     --white: #ffffff;
@@ -13,6 +13,16 @@
     --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
 }
 
+body.dark {
+    --dark-bg: #0f0f0f;
+    --darker-bg: #000000;
+    --text-main: #ffffff;
+    --text-muted: #9ca3af;
+    --white: #1a1a1a;
+    --border-color: #333333;
+    background-color: var(--dark-bg);
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -20,7 +30,7 @@
 }
 
 body {
-    font-family: 'Inter', sans-serif;
+    font-family: system-ui, Arial, sans-serif;
     background-color: #f9fafb;
     color: var(--text-main);
 }
@@ -34,7 +44,7 @@ body {
 .sidebar {
     width: 280px;
     background-color: var(--dark-bg);
-    color: var(--white);
+    color: var(--text-main);
     padding: 2rem 1.5rem;
     display: flex;
     flex-direction: column;
@@ -55,7 +65,7 @@ body {
     width: 40px;
     height: 40px;
     background-color: var(--primary-color);
-    color: var(--dark-bg);
+    color: #111827;
     border-radius: 10px;
     display: flex;
     align-items: center;
@@ -96,7 +106,7 @@ body {
 
 .nav-link:hover,
 .nav-link.active {
-    background-color: rgba(255, 204, 51, 0.1);
+    background-color: rgba(255, 196, 0, 0.1);
     color: var(--primary-color);
 }
 
@@ -154,7 +164,7 @@ body {
 .btn-edit,
 .btn-save {
     background-color: var(--primary-color);
-    color: var(--dark-bg);
+    color: #111827;
     border: none;
     padding: 0.75rem 1.5rem;
     border-radius: 12px;
@@ -164,7 +174,7 @@ body {
     align-items: center;
     gap: 0.5rem;
     transition: all 0.3s;
-    box-shadow: 0 4px 12px rgba(255, 204, 51, 0.2);
+    box-shadow: 0 4px 12px rgba(255, 196, 0, 0.2);
 }
 
 .btn-edit:hover,
@@ -286,13 +296,13 @@ body {
 }
 
 .badge-premium {
-    background-color: rgba(255, 204, 51, 0.15);
+    background-color: rgba(255, 196, 0, 0.15);
     color: #d97706;
     padding: 0.4rem 1rem;
     border-radius: 50px;
     font-size: 0.75rem;
     font-weight: 700;
-    border: 1px solid rgba(255, 204, 51, 0.3);
+    border: 1px solid rgba(255, 196, 0, 0.3);
 }
 
 /* Grid Layout */
@@ -461,7 +471,8 @@ body {
     width: 100%;
     padding: 0.75rem;
     background: transparent;
-    border: 1px solid var(--dark-bg);
+    border: 1px solid var(--text-main);
+    color: var(--text-main);
     border-radius: 10px;
     font-weight: 700;
     cursor: pointer;
@@ -469,8 +480,8 @@ body {
 }
 
 .btn-outline-dark:hover {
-    background-color: var(--dark-bg);
-    color: var(--white);
+    background-color: var(--text-main);
+    color: var(--dark-bg);
 }
 
 /* Toggle Switch */

@@ -1,9 +1,9 @@
 /* track_mechanic.css */
 :root {
-    --primary-color: #ffcc33;
+    --primary-color: #ffc400;
     --primary-hover: #e6b82e;
-    --dark-bg: #111827;
-    --darker-bg: #0f172a;
+    --dark-bg: #ffffff;
+    --darker-bg: #f3f4f6;
     --text-main: #111827;
     --text-muted: #6b7280;
     --white: #ffffff;
@@ -13,6 +13,16 @@
     --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
 }
 
+body.dark {
+    --dark-bg: #0f0f0f;
+    --darker-bg: #000000;
+    --text-main: #ffffff;
+    --text-muted: #9ca3af;
+    --white: #1a1a1a;
+    --border-color: #333333;
+    background-color: var(--dark-bg);
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -20,7 +30,7 @@
 }
 
 body {
-    font-family: 'Inter', sans-serif;
+    font-family: system-ui, Arial, sans-serif;
     background-color: #f3f4f6;
     height: 100vh;
     overflow: hidden;
@@ -31,7 +41,7 @@ body {
 /* Header */
 .tracking-header {
     background-color: var(--dark-bg);
-    color: var(--white);
+    color: var(--text-main);
     padding: 1rem 1.5rem;
     position: relative;
     z-index: 1000;
@@ -46,7 +56,7 @@ body {
 .btn-back {
     background: transparent;
     border: none;
-    color: var(--white);
+    color: var(--text-main);
     font-size: 1.2rem;
     cursor: pointer;
 }
@@ -63,13 +73,13 @@ body {
 
 .status-badge {
     margin-left: auto;
-    background-color: rgba(255, 204, 51, 0.1);
+    background-color: rgba(255, 196, 0, 0.1);
     color: var(--primary-color);
     padding: 0.4rem 0.8rem;
     border-radius: 50px;
     font-size: 0.75rem;
     font-weight: 600;
-    border: 1px solid rgba(255, 204, 51, 0.2);
+    border: 1px solid rgba(255, 196, 0, 0.2);
 }
 
 /* Tracking Container */
@@ -106,7 +116,7 @@ body {
     width: 40px;
     height: 40px;
     background-color: var(--dark-bg);
-    color: var(--primary-color);
+    color: #111827;
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -118,7 +128,7 @@ body {
     display: block;
     font-size: 0.75rem;
     font-weight: 600;
-    color: var(--dark-bg);
+    color: #111827;
     opacity: 0.7;
     text-transform: uppercase;
     letter-spacing: 0.05em;
@@ -128,13 +138,13 @@ body {
     display: block;
     font-size: 1.5rem;
     font-weight: 800;
-    color: var(--dark-bg);
+    color: #111827;
 }
 
 .info-divider {
     width: 1px;
     height: 40px;
-    background-color: var(--dark-bg);
+    background-color: #111827;
     opacity: 0.1;
 }
 
@@ -295,7 +305,7 @@ body {
     display: block;
     font-size: 1rem;
     font-weight: 700;
-    color: var(--dark-bg);
+    color: var(--text-main);
 }
 
 .detail-box .value.highlight {
@@ -375,12 +385,12 @@ body {
 
 .timeline-step.active .step-icon {
     background-color: var(--primary-color);
-    color: var(--dark-bg);
-    box-shadow: 0 0 0 4px rgba(255, 204, 51, 0.2);
+    color: #111827;
+    box-shadow: 0 0 0 4px rgba(255, 196, 0, 0.2);
 }
 
 .timeline-step.active span {
-    color: var(--dark-bg);
+    color: var(--text-main);
     font-weight: 700;
 }
 
@@ -394,7 +404,7 @@ body {
 
 .mechanic-marker {
     background: var(--primary-color);
-    border: 3px solid var(--dark-bg);
+    border: 3px solid var(--text-main);
     border-radius: 50%;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
 }

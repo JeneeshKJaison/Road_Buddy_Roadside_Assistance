@@ -1,9 +1,9 @@
 :root {
-    --primary-yellow: #ffcc33;
+    --primary-yellow: #ffc400;
     --primary-yellow-hover: #e6b800;
-    --dark-bg: #111827;
-    --sidebar-bg: #111827;
-    --sidebar-hover: #1f2937;
+    --dark-bg: #ffffff;
+    --sidebar-bg: #ffffff;
+    --sidebar-hover: #f3f4f6;
     --main-bg: #f3f4f6;
     --card-bg: #ffffff;
     --text-main: #111827;
@@ -11,11 +11,22 @@
     --border-color: #e5e7eb;
 }
 
+body.dark {
+    --main-bg: #0f0f0f;
+    --sidebar-bg: #0f0f0f;
+    --sidebar-hover: #1f2937;
+    --card-bg: #1a1a1a;
+    --text-main: #ffffff;
+    --text-muted: #9ca3af;
+    --border-color: #333333;
+    --dark-bg: #0f0f0f;
+}
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-family: system-ui, Arial, sans-serif;
 }
 
 body {
@@ -29,7 +40,7 @@ body {
 .sidebar {
     width: 260px;
     background-color: var(--sidebar-bg);
-    color: white;
+    color: var(--text-main);
     display: flex;
     flex-direction: column;
     padding: 20px 0;
@@ -51,7 +62,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    color: var(--dark-bg);
+    color: #111827;
     font-size: 20px;
 }
 
@@ -81,7 +92,7 @@ body {
     align-items: center;
     gap: 12px;
     padding: 12px 16px;
-    color: #9ca3af;
+    color: var(--text-muted);
     text-decoration: none;
     font-size: 14px;
     font-weight: 500;
@@ -102,7 +113,7 @@ body {
 }
 
 .nav-link.active {
-    background-color: rgba(255, 204, 51, 0.1);
+    background-color: rgba(255, 196, 0, 0.1);
 }
 
 .sidebar-footer {
@@ -155,7 +166,7 @@ body {
 
 .btn-primary {
     background-color: var(--primary-yellow);
-    color: var(--dark-bg);
+    color: #111827;
     border: none;
     padding: 10px 20px;
     border-radius: 8px;
@@ -214,7 +225,7 @@ body {
 .stat-icon {
     width: 48px;
     height: 48px;
-    background-color: rgba(255, 204, 51, 0.1);
+    background-color: rgba(255, 196, 0, 0.1);
     color: var(--primary-yellow);
     border-radius: 12px;
     display: flex;
@@ -251,7 +262,7 @@ body {
 .service-icon {
     width: 56px;
     height: 56px;
-    background-color: rgba(255, 204, 51, 0.1);
+    background-color: rgba(255, 196, 0, 0.1);
     color: var(--primary-yellow);
     border-radius: 12px;
     display: flex;
@@ -371,8 +382,8 @@ body {
 }
 
 .marker-label {
-    background: #111827;
-    color: white;
+    background: var(--text-main);
+    color: var(--main-bg);
     font-size: 10px;
     padding: 2px 8px;
     border-radius: 4px;

@@ -37,4 +37,17 @@ document.addEventListener("DOMContentLoaded", () => {
             window.location.href = "login.html";
         });
     }
+
+    // Theme Toggle
+    const themeToggleBtn = document.getElementById("themeToggle");
+    if (themeToggleBtn) {
+        themeToggleBtn.addEventListener("click", function () {
+            document.body.classList.toggle("dark");
+            if (document.body.classList.contains("dark")) {
+                this.textContent = "☀️";
+            } else {
+                this.textContent = "🌙";
+            }
+        });
+    }
 });

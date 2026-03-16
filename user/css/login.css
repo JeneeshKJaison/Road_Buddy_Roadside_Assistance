@@ -2,7 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: Arial, sans-serif;
+    font-family: system-ui, Arial, sans-serif;
 }
 
 body {
@@ -11,7 +11,7 @@ body {
     justify-content: center;
     align-items: center;
     background:
-        linear-gradient(rgba(255, 204, 51, 0.85), rgba(255, 204, 51, 0.4)),
+        linear-gradient(rgba(255, 196, 0, 0.85), rgba(255, 196, 0, 0.4)),
         url('../images/car.jpg') no-repeat center center/cover;
 }
 
@@ -52,7 +52,7 @@ body {
 .icon {
     width: 35px;
     height: 35px;
-    background: #ffcc33;
+    background: #ffc400;
     color: black;
     display: flex;
     align-items: center;
@@ -63,7 +63,7 @@ body {
 }
 
 .signup-text a {
-    color: #ffcc33;
+    color: #ffc400;
     text-decoration: none;
     font-weight: bold;
 }
@@ -111,7 +111,7 @@ body {
 .login-box button {
     width: 100%;
     padding: 10px;
-    background: #ffcc33;
+    background: #ffc400;
     border: none;
     border-radius: 5px;
     font-weight: bold;
